@@ -1,0 +1,10 @@
+node_modules
+.next
+
+# personal files, kept off the public repo
+cv
+
+# local tool settings
+.claude
+
+.env*
